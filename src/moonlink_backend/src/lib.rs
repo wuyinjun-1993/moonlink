@@ -5,6 +5,10 @@ mod parquet_utils;
 mod recovery_utils;
 pub mod table_config;
 pub mod table_status;
+pub mod mvcc;
+pub mod versioned_row;
+pub mod version_store;
+pub mod versioned_batch;
 
 use arrow_schema::Schema;
 pub use error::{Error, Result};
